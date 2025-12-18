@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>j a content</title>
+    <style>
+
+        div {
+            border : 1px dotted;
+        }
+        .grid-container {
+            display : grid;
+            grid-template-columns: 25% auto 200px;
+            grid-template-rows: 300px 200px 100px;
+            gap : 10px 10px;
+            justify-items : stretch;
+            align-items: stretch;
+            justify-content: space-around;
+            /* justify-content: center, end, start; */
+            align-content: space-around;
+            height: 900px;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- div.item-grid${item-grid$}*chiffre -->
+        <div class="item-grid1">item-grid1</div>
+        <div class="item-grid2">item-grid2</div>
+        <div class="item-grid3">item-grid3</div>
+        <div class="item-grid4">item-grid4</div>
+        <div class="item-grid5">item-grid5</div>
+        <div class="item-grid6">item-grid6</div>
+        <div class="item-grid7">item-grid7</div>
+        <div class="item-grid8">item-grid8</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+p {
+    color: rgb(63, 189, 80);
+    background-color: black;
+    /* commentaire une ligne */
+    /*
+    commentaire
+    plusieurs
+    lignes 
+    */
+}
+
+/* selecteur universelle */
+* {
+    color: red;
+}
+
+/* combinaison de deux selecteur */
+h1 , h2 {
+    color: cyan;
+}
+
+div p {
+    color:white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p a {
+    color: violet;
+}
+
+/* element parent */
+body > a {
+    color: yellow;
+}
+
+/* element cible, suivi */
+a + h3 {
+    color:tomato;
+}
+
+/* meme niveau */
+h2 ~ i {
+    color: teal;
+}
+
+/* id */
+#blue {
+    color: blue;
+    background-color: white;
+}
+/* class */
+.titre-class {
+    color: black;
+    background-color: white;
+}
+
+.big-text {
+    color: chocolate;
+    font-size: 30px;
+    background-color: white;
+}
+b, ul , li {
+    color: black;
+}
+/* Conflit, ordre */
+
+/* 1-important */
+p {
+    color:grey !important;
+}
+
+/* 2-precision du selecteur */
+/*Style defini dans un attribut HTML ex <p style='color:red';>..
+ Selecteur #id
+ Selecteur d'attribut .class ou un autre selecteur d'attribut
+ Selecteur d'element ou pseudo-element => qui n'as pas d'element ex <p>jjjj</p>
+ */
+ /* 3-ordre du précision 
+ dernier vers le premier
+ */
+ .class-span {
+     color: yellowgreen;
+ }

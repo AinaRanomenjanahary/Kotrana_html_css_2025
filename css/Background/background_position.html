@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background-image</title>
+    <style>
+        .box {
+            width: 600px;
+            height: 400px;
+            border: 20px solid rgba(0, 0, 0, 0.11);
+            background-image: url("1\ Etoile.png");
+            background-repeat: no-repeat;
+            background-origin: padding-box; /* se fait referer (entre dans padding) à la padding*/
+            /* background-origin: border-box; => l'image se fait referer a la border externe */
+            background-position: bottom right ; /*center left top right 10%  50% 20px 100px*/
+            /* background-position: 10% 100% ou px ou top 50px(50px gauche de la top); axe x:10% y:100% */
+        }
+    </style>
+</head>
+<body>
+    <h1>Titre de niveau 1</h1>
+
+    <div class="box">
+
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt repudiandae, magni at facilis perspiciatis mollitia quasi delectus! Obcaecati voluptate deserunt quisquam praesentium cupiditate similique alias, non odio nostrum sunt dolores.</p>
+</body>
+</html>

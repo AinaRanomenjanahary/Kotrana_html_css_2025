@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex basis,plutôt d'utiliser width (axe principale seulement) , cela est perfect que ce soit sur l'axe principale que ce soit dans l'axe secondaire</title>
+    <style>
+        
+        #conteneur-flexible {
+            display: flex;
+            flex-direction: row;
+            border: 5px solid;
+            height: 500px;
+            
+        }
+
+        #flex-item1 {
+            background-color: red;
+            flex-basis: 33.33%; /*celui ci est tjrs prend le 1er place, il écrasait le propriété width ci dessous*/
+            width: 20%;
+        }
+
+        #flex-item2 {
+            background-color: white;
+            flex-basis: 33.33%;
+        }    
+        #flex-item3 {
+            background-color: green;
+            flex-basis: 33.33%;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="conteneur-flexible">
+        <div id="flex-item1">1</div>
+        <div id="flex-item2">2</div>
+        <div id="flex-item3">3</div>
+    </div>
+
+</body>
+</html>

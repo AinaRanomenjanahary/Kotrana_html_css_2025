@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media queries</title>
+</head>
+<body>
+    <h1>1) types de média</h1>
+    <ul>
+        <li>all : correspond pour tous les appareils</li>
+        <li>print : correspond aux materiaux paginés et aux documents consultés en aperçu avant impression</li>
+        <li>screen : correspond aux appareils dotés d'un écran</li>
+        <li>speech : correspond aux outils de synthèse vocale</li>
+    </ul>
+    <h1>2) Quelques caractéristiques média (media features)</h1>
+    <ul>
+        <li><h2>prefixe min- ou max-, ex: min-width</h2></li>
+        <li>width</li>
+        <li>height</li>
+        <li>aspect-ratio : rapport largeur/hauteur de la zone d'affichage</li>
+        <li>orientation : orientation de la zone d'affichage : portrait ou paysage</li>
+        <li>resolution : densité de pixel pour l'appareil d'affichage</li>
+        <li>scan : processus de scan de l'appareil d'affichage</li>
+        <li>grid : type d'écran de l'appareil : matriciel ou grille?</li> 
+    </ul>
+    <h1>3) opérateurs logiques</h1>
+    <ul>
+        <li>and : l'opérateur and permet de combiner plusieurs requêtes média en une seule</li>
+        <li>not : l'opérateur not est utlisé afin d'obtenir le résultat opposé d'une requête</li>
+        <li>only : l'opérateur est utilisé afin d'appliquer un style uniquement si l'intégralité de la requête est verifiée. il permet d'empêcher quelques problèmes d'affichage dans les anciens navigateurs d'appliquer les styles concernées</li>
+        <li>, virgule : permet de combiner plusieurs requêtes en une</li>
+    </ul>
+    <h2>exemple d'utilisation :  
+        <pre>
+            @media screen and (max-width : 1024px)
+                {
+                    regles css
+                }
+        </pre>
+        
+    </h2>
+</body>
+</html>

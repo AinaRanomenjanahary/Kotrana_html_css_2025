@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+         * {
+             margin: 0;
+         }
+        h3 {
+            position: relative;
+            top: 0px;
+            left: 100px;
+            font-size: 40px;
+            color: chartreuse;
+        }
+
+        h2 {
+            position: fixed;
+            color: red;
+            font-size: 50px;
+            /* text-shadow: 20px 20px 3px red; */
+            left : 250px;
+            top : 250px;
+        }
+
+        h4 {
+            position:sticky;
+            color: blue;
+            background-color: blueviolet;
+            font-size: 45px;
+            font-family: fantasy;
+            top : 0px;
+        }
+
+        div {
+            position: relative;
+            border: solid yellow;
+            width: 300px;
+            height: 200px;
+        }
+        h5 {
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+            color: turquoise;
+        }
+    </style>
+</head>
+<body>
+    
+    <h3>RELATIVE</h3>
+    <h1>Propriétés position</h1>
+    <ul>
+        <li>static : c'est la valeur par défaut</li>
+        <li>relative : top right bottom left sur l'ecran tout entier</li>
+        <li>fixed : l'element va rester tjrs au meme endroit : en cas de scroll</li>
+        <li>absolute : top right bottom left mais par rapport à l'elmt parent mais pas sur l'ecran, ex div </li>
+        <li>sticky : comme navbar, reste tjrs sur la haute de la page meme on scroller ex top 0px</li>
+        <ul>difference entre fixed et sticky
+            <li>fixed : tjrs fixé, sortie de flux le flux</li>
+            <li>stick : ça peut bouger ou rester ou...çad depend de la propriété qu'on lui donne </li>    
+        </ul>
+        
+    </ul>
+    <h4>STICKY</h4>
+    <h2>FIXED</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus odio praesentium explicabo, ratione debitis mollitia qui commodi. Expedita quae excepturi quod fugiat possimus. Rem voluptate consequuntur iure laboriosam quae culpa.
+    Voluptas, dicta. Ullam hic nulla eum. Aperiam maxime et inventore voluptatem porro explicabo, ea quidem natus laborum consectetur possimus necessitatibus ad praesentium in modi quisquam minus dignissimos similique vel delectus?
+    Assumenda sint dicta dolorem consectetur ut vitae veniam, sed sapiente et tempora deleniti commodi adipisci, voluptates ratione quis delectus repellat possimus, hic rem fuga. Ducimus earum rem dolore omnis eum?
+    Ad provident, maxime, amet similique atque mollitia, aliquid iusto tempore accusamus dicta repellat ipsa? Deserunt quae rem minus! Placeat aperiam quos ut magni ipsum aliquam error temporibus. Facere, corrupti quas!
+    Saepe, non fugiat repellendus obcaecati a optio nihil eveniet. Ratione sint dolorem cumque incidunt nam aperiam? Dignissimos et nisi impedit, fugit sequi commodi rem. Ducimus mollitia aliquid repellat temporibus placeat! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam tenetur eius veritatis similique praesentium exercitationem amet sequi accusamus alias voluptatem! Assumenda est tempora quam quas magnam cumque vel molestiae porro!
+    Aspernatur doloribus fugiat velit dicta voluptatem! Veniam, et sequi unde quod error voluptatibus molestias quis mollitia impedit itaque? Aspernatur a facilis ad sed? Pariatur eum obcaecati natus magni, laudantium nulla?
+    Aliquid expedita in rem nobis! Autem animi, delectus repellendus odit doloribus laudantium quidem vero et cum a? Quos, ipsum veritatis quo hic praesentium est expedita ullam, in libero repudiandae minus.
+    Adipisci rerum fugiat consequatur molestiae vitae neque odit laudantium, eum, aut quis cumque eos sunt nam nemo voluptatum ab optio. Rerum facere quae ab animi dolorum sapiente veritatis, labore et!
+    Placeat veniam animi consectetur error culpa provident, optio minus itaque illum est consequatur voluptatem quas id, beatae voluptates voluptatibus eius praesentium. Aut, qui sunt iste eveniet deserunt beatae non repellendus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci tempora culpa dolor modi obcaecati, impedit distinctio? Officia atque corporis, tenetur praesentium et maiores repudiandae? Asperiores nihil repudiandae blanditiis perferendis ipsum.
+    Odio sapiente enim sequi dolore repellat, dicta reiciendis qui officiis autem perspiciatis nihil voluptas ab neque illum omnis consequatur officia suscipit architecto nostrum aliquam nisi, eveniet rem facere! Inventore, id.
+    Molestiae error odio facilis nobis cum repellat nostrum maiores sunt, non fugit voluptatum quas magni eligendi architecto, quidem modi dolorem eum minus! Nostrum asperiores reiciendis vitae nemo numquam corrupti in?
+    Quod explicabo consectetur et quo numquam! Totam, eum cum possimus repudiandae earum accusamus ipsam enim, praesentium autem quibusdam voluptates. Architecto porro harum exercitationem maxime incidunt praesentium eos? Consequuntur, provident esse! </p>
+    <div>
+        <h5>ABSOLUTE</h5>
+    </div>
+    <p>Accusantium repudiandae laudantium impedit. Vel quidem perferendis atque expedita, corporis error aspernatur libero cupiditate fugit obcaecati alias officia facere beatae consequatur dolorem sit ex eaque modi at dicta aliquid necessitatibus?
+    Aliquam facilis eum accusantium, magnam laborum dolor nesciunt. Iste quia ut quaerat odio, totam nisi enim cumque accusantium porro quod? Cum quo corporis laborum aut magnam doloremque ullam temporibus commodi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, earum velit et ipsa vel fuga qui, culpa odit placeat modi illo itaque autem optio corporis officiis dignissimos molestias quia aperiam!Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda blanditiis maxime, cum nam atque eaque vel eos voluptate, id excepturi sapiente? Impedit ut architecto neque, ab ullam necessitatibus veniam. Modi.lorem*5
+ Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis in ex enim unde necessitatibus, id quia minima exercitationem tenetur vel rerum, repellat explicabo. Ipsam ratione suscipit reprehenderit perferendis, magni iste?
+ Adipisci natus hic necessitatibus dolorem et distinctio magni, sint molestias explicabo, sed vitae harum numquam assumenda aliquid optio omnis, temporibus minus dolore quasi mollitia autem alias non! Labore, odit magnam.
+ Qui laboriosam doloremque ratione dolor assumenda sapiente quas velit quasi, cupiditate nostrum odio aspernatur culpa hic mollitia recusandae sit molestiae, veniam dolores! Necessitatibus unde eveniet hic illum dolore similique enim?
+ Laboriosam reiciendis voluptatum voluptates, quisquam consequuntur earum quaerat rem dolore. Eaque voluptates ad sint porro repellendus vero architecto accusantium unde. Illum illo dicta, distinctio excepturi quisquam repellat necessitatibus qui expedita?
+ Eum voluptatum debitis molestiae maxime velit. Nemo odit esse totam quidem velit consequatur animi quisquam dicta. Temporibus, dolorem ea! Commodi mollitia laborum enim autem eius labore consequatur tenetur repellat debitis.</p>
+</body>
+</html>

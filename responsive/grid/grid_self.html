@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid justify and align items</title>
+    <style>
+
+        div {
+            border : 1px dotted;
+        }
+
+        .grid-container {
+            display : grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            /*ou grid-template-columns: repeat(8, 1fr);*/
+            grid-template-rows: 200px 200px 200px;
+            gap : 10px;
+            justify-items: stretch;
+            /* justify-items: center, stretch, start, end; */
+            align-items: stretch;
+        }
+
+        .item-grid2 {
+            align-self: center;
+            justify-self: center;
+        }    
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- div.item-grid${item-grid$}*chiffre -->
+        <div class="item-grid1" style="background-color: antiquewhite;">item-grid1</div>
+        <div class="item-grid2" style="background-color: aqua;">item-grid2</div>
+        <div class="item-grid3" style="background-color: blue;">item-grid3</div>
+        <div class="item-grid4" style="background-color: brown;">item-grid4</div>
+        <div class="item-grid5" style="background-color: cornflowerblue;">item-grid5</div>
+        <div class="item-grid6" style="background-color: darkgreen;">item-grid6</div>
+        <div class="item-grid7" style="background-color: darkmagenta;">item-grid7</div>
+        <div class="item-grid8" style="background-color: darkslategray;">item-grid8</div>
+        <div class="item-grid9" style="background-color:dimgrey;">item-grid9</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-element</title>
+    <style>
+        .p2::before{
+            content: " *** ";
+        }
+
+        .p2::after{
+            content: " ### ";
+        }
+
+        .p1::first-letter{
+            font-size: 30px;
+        }
+
+        .p1::first-line{
+            color: blueviolet;
+        }
+
+        .h1::selection{
+            background-color: black;
+            color:chartreuse;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1 class="h1">Pseudo element</h1>
+
+    <p class="p1">Paragraphe 1 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero soluta vitae ad aut commodi eaque sapiente fuga dolor, iure magni at quibusdam. Reprehenderit, labore! Perferendis ex omnis id! Quasi, illum!</p>
+
+    <p class="p2">Paragraphe 2</p>
+</body>
+</html>

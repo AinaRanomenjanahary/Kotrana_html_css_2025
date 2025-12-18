@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+
+        .container {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            
+            animation-name: anim1;
+            animation-duration: 2s;
+            animation-delay: 2s;
+            animation-iteration-count: 2;
+            /* animation-iteration-count: infinite; infinie */
+            animation-direction: normal;
+        }
+
+        @keyframes anim1 {
+            from {background-color: green;}
+            to {background-color: blue;}
+        }
+
+        .container2 {
+            animation-name: anim2;
+            /* pour les autre navigateurs en cas de problème */
+            -webkit-animation-name: anim2;
+            /* etc */
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            position: relative;
+
+        }
+
+        @keyframes anim2 {
+            0% {left: 0px; top: 0px}
+            25% {left: 300px; top: 0px; color: red}
+            50% {left: 300px; top: 200px; color: green}
+            75% {left: 0px; top: 200px; color:rgb(217, 238, 27)}
+            100% {left: 0px; top: 0px}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste, mollitia dicta recusandae, ipsum repellendus quod accusantium animi perferendis fugit et, suscipit aspernatur voluptatem omnis facere neque illum provident asperiores velit.</p>
+    </div>
+
+    <div class="container2">
+        <h1>titre de niveau 1</h1>
+    </div>
+</body>
+</html>

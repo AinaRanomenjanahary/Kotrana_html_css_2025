@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+    <style>
+        /* display : block : affichage sous forme d'un bloc*/
+        /* display : inline : affichage en ligne */
+        /* display : none : l'element n'est pas affiché */
+        /* display : inline-block : c'est une manière de mettre les élements inline tout en preservant leurs capacités d'elements block */
+        p {
+            border : solid black;
+            /* display : inline : affichage en ligne */
+            display: inline;
+        }
+
+        a {
+            border: dotted black;
+            /* display : block : affichage sous forme d'un bloc*/
+            display: block;
+        }
+
+        .inline-block {
+            border: unset black;
+             /* display : inline-block : c'est une manière de mettre les élements inline tout en preservant leurs capacités d'elements block */
+            /* on peut ajouter et ou changer le valeur de width ... */
+            display: inline-block;
+            width: 300px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+     <p>display : block : affichage sous forme d'un bloc</p>
+     <p>display : inline : affichage en ligne </p>
+     <p>display : none : l'element n'est pas affiché </p>
+     <p>display : inline-block : c'est une manière de mettre les élements inline tout en preservant leurs capacités d'elements block </p>
+     <hr>
+     <a href="lien">lien1</a>
+     <a href="lien">lien2</a>
+     <a href="lien">lien3</a>
+     <hr>
+     <p class="inline-block" href="#">lien 4</p>
+     <p class="inline-block" href="#">lien 5</p>
+</body>
+</html>

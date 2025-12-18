@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unite de mesure</title>
+    <style>
+        .html{
+            /* c'est sa valeur par défaut(mais on peut le changer qd mm) . on n'oblige pas de le coder mais c'est juste 
+            pour montrer,expliquer son fonctionnement en rem 
+            */
+            font-size: 16px;
+        }
+        .box {
+            border: 2px solid;
+            background-color: greenyellow;
+            /* 1-Unite absolue */
+            /* width: 10cm; */
+            /* point */
+            /* width: 200pt; */
+            /* pica  */
+            /* width: 15pc; */
+            /*pouce*/
+            /* height: 2in; */
+            /* 2-Unite relative */
+            /* % */
+            width: 100%;
+            /* pixel */
+            /* width: 800px; il fait partie de relative pcq il garde tjr son pixel peu importe l'appareil utilisé ex smartphone,etc */
+            /* em relatif à la taille de la police d'element
+            1em correspond à la 100%  ou 16px par défaut de la taille defini
+             */
+            /* width:  */
+            font-size: 20px;
+        }
+        .box p {
+            border: 5px dotted blue;
+            /* width: 50%; */
+            /* em relatif à la taille de la police d'element
+            1em correspond à la 100%  ou 16px par défaut de la taille defini 
+            ou xem de la taille defini ex dans le box parent si font-size 20px donc
+            2*20px pour p
+
+             */
+             /* 2em = 16*2 px */
+            /* font-size: 2em;  */
+            /* rem c'est basé à partir de la font-size du html par défaut 16px */
+            font-size: 2rem;
+        }
+        .box a{
+            font-size: 1em;
+        }
+        /* view vh et vw*/
+        /* le % c'est par rapport à element parent 
+        tandis que le vw et vw sont par rapport à la fenetre
+        */
+        .v {
+            border: 2px solid;
+            background-color: bisque;
+            width: 50%;
+            /* height: 50%; */
+        }
+        .v p {
+            border: 2px solid;
+            width: 50vw ;
+            /* height: 50vh; */
+        }
+    </style>
+
+</head>
+<body>
+    <div class="box">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum atque ipsa amet impedit ad, sapiente praesentium cumque voluptatum deleniti enim unde. Enim nisi voluptate ullam excepturi, cupiditate maiores similique nobis!
+        </p>
+        <a href="#">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore eligendi ab a dicta nam consequatur, beatae minima voluptates, hic nisi eveniet quasi neque amet obcaecati nobis modi aliquam dolor non.</a>
+    </div>
+    <div class="v">
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt perferendis repudiandae iure? Atque quia minima iusto, veniam totam assumenda. Possimus corporis aliquam ex sint? Ad omnis magnam veniam a dolorum!
+        </p>
+        <a href="#">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, animi eum quibusdam nesciunt dignissimos repellendus architecto error cum ratione eos necessitatibus repudiandae nobis quod temporibus, vero consequatur porro est. Cum!</a>
+    </div>
+</body>
+</html>

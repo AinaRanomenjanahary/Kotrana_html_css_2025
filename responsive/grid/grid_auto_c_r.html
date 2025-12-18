@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid auto columns rows</title>
+    <style>
+
+        div {
+            border : 1px dotted;
+        }
+
+        .grid-container {
+            display : grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            /*ou grid-template-columns: repeat(8, 1fr);*/
+            grid-template-rows: 200px 200px;
+            gap : 10px;
+            justify-items: stretch;
+            /* justify-items: center, stretch, start, end; */
+            align-items: stretch;
+            grid-auto-flow: row;
+            /* grid-auto-flow: column ,row, dense; */
+            grid-auto-rows: 300px;
+            /* pour column => */
+            /* grid-auto-columns : 300px */
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- div.item-grid${item-grid$}*chiffre -->
+        <div class="item" style="background-color: antiquewhite;">item-grid1</div>
+        <div class="item" style="background-color: aqua;">item-grid2</div>
+        <div class="item" style="background-color: blue;">item-grid3</div>
+        <div class="item" style="background-color: brown;">item-grid4</div>
+        <div class="item" style="background-color: cornflowerblue;">item-grid5</div>
+        <div class="item" style="background-color: darkgreen;">item-grid6</div>
+        <div class="item" style="background-color: darkmagenta;">item-grid7</div>
+        <div class="item" style="background-color: darkslategray;">item-grid8</div>
+        <div class="item" style="background-color:dimgrey;">item-grid9</div>
+    </div>
+</body>
+</html>

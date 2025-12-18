@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo classe</title>
+    <style>
+        a:hover{
+            background-color: red;
+        }
+
+        a:link{
+            color: rgb(199, 22, 119);
+        }
+
+        a:visited{
+            color:turquoise;
+        }
+
+        a:active{
+            font-family:fantasy;
+        }
+
+        /* tout l'enfant de son parent */
+        p:first-child{
+            color:tomato;
+        }
+
+        /* tout l'enfant de son parent */
+        p:last-child{
+            color: yellowgreen;
+        }
+
+        p:nth-child(2){
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>pseudo class</h1>
+
+    <a href="#f">ceci est un lien</a>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi repellat necessitatibus nemo voluptatibus porro quibusdam soluta dignissimos numquam doloremque excepturi, perspiciatis magnam id illo voluptatum voluptas. Laudantium minima soluta eius.
+        </p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid iusto sapiente velit voluptatem excepturi aspernatur maxime perspiciatis obcaecati. Reiciendis animi earum sapiente minus saepe in quo suscipit voluptas deserunt ad!</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique eligendi nostrum architecto distinctio, libero vel ipsa sit ad in, porro recusandae, fuga molestiae esse reprehenderit doloribus? Doloribus, ad eos. Earum.</p>
+    </div>
+    <p>Paragraphe en dehors de la div</p>
+</body>
+</html>

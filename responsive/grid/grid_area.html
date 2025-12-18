@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid tepmlate area</title>
+
+    <style>
+        .container-grid {
+            display: grid;
+            grid-template-areas: 
+            "entete entete entete"
+            "col contenu contenu"
+            "pied pied pied";
+        }
+
+        .header {
+            grid-area: entete;
+            background-color: green;
+            height: 100px;
+        }
+
+        .left-col {
+            grid-area: col;
+            background-color: red;
+        }
+
+        .content {
+            grid-area: contenu;
+            background-color: yellow;
+            height: 500px;
+        }
+
+        .footer {
+            grid-area : pied;
+            background-color: gray;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-grid">
+        
+        <div class="header">
+            Header
+        </div>
+
+        <div class="left-col">
+            Column
+        </div>
+
+        <div class="content">
+            Content
+        </div>
+
+        <div class="footer">
+            Footer
+        </div>
+    </div>
+</body>
+</html>

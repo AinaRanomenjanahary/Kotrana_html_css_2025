@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: hsl(60, 65%, 86%);
+}
+.flex-conteneur {
+    display: flex;
+    flex-wrap: wrap;
+    width: 900px;
+    margin: auto;
+}
+
+.header {
+    background-color: black;
+    color: white;
+    height: 120px;
+    flex : 0 0 100%;
+}
+
+.content {
+    background-color: gray;
+    color: white;
+    height: 400px;
+    flex : 0 0 70%;
+    order: 2;
+}
+
+.aside {
+    background-color: green;
+    color: white;
+    height: 400px;
+    flex : 0 0 30%;
+    order: 1;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    height: 80px;
+    flex : 0 0 100%;
+    order: 3;
+}
+
+@media screen and (max-width:900px) 
+{
+   .content {
+       flex-basis : 100%;
+       order : 1;
+   }
+   
+   .aside {
+       flex-basis : 100%;
+       order: 2;
+   }
+
+   .flex-conteneur {
+       width: 100%;
+   }
+}
+@media screen and (max-width:500px)
+{
+    .aside {
+        display: none;
+    }
+    
+}

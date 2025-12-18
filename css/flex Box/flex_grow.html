@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex grow</title>
+    <style>
+        
+        #conteneur-flexible {
+            display: flex;
+            border: 5px solid;
+            
+        }
+
+        #flex-item1 {
+            background-color: red;
+            width:100px;
+            height: 100px;
+            flex-grow: 1;
+        }
+
+        #flex-item2 {
+            background-color: yellow;
+            width: 100px;
+            height:100px;
+            flex-grow: 1;
+        }
+
+        #flex-item3 {
+            background-color: green;
+            width: 100px;
+            height: 100px;
+            flex-grow: 1;
+        }
+
+        #conteneur-flexible-flexgrow010 {
+            display: flex;
+            border: 5px solid;
+            
+        }
+
+        #flex-item1-grow0 {
+            background-color: red;
+            width:100px;
+            height: 100px;
+            flex-grow: 0;
+        }
+
+        #flex-item2-grow1 {
+            background-color: yellow;
+            width: 100px;
+            height:100px;
+            flex-grow: 1;
+        }
+
+        #flex-item3-grow0 {
+            background-color: green;
+            width: 100px;
+            height: 100px;
+            flex-grow: 0;
+        }
+
+        #conteneur-flexible-flexgrow123 {
+            display: flex;
+            border: 5px solid;
+            
+        }
+
+        #flex-item1-grow1 {
+            background-color: red;
+            width: 100px;
+            height:100px;
+            flex-grow: 1;
+        }
+
+        #flex-item2-grow2 {
+            background-color: yellow;
+            width: 100px;
+            height:100px;
+            flex-grow: 2;
+        }
+
+        #flex-item3-grow3 {
+            background-color: green;
+            width: 100px;
+            height:100px;
+            flex-grow: 3;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="conteneur-flexible">
+        <div id="flex-item1">1</div>
+        <div id="flex-item2">2</div>
+        <div id="flex-item3">3</div>
+    </div>
+    <br>
+    <div id="conteneur-flexible-flexgrow010">
+        <div id="flex-item1-grow0">1</div>
+        <div id="flex-item2-grow1">2</div>
+        <div id="flex-item3-grow0">3</div>
+    </div>
+    <br>
+    <div id="conteneur-flexible-flexgrow123">
+        <div id="flex-item1-grow1">1</div>
+        <div id="flex-item2-grow2">2</div>
+        <div id="flex-item3-grow3">3</div>
+    </div>
+</body>
+</html>

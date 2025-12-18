@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid gap</title>
+    <style>
+        div {
+            border : 1px dotted;
+        }
+        .grid-container {
+            display : grid;
+            grid-template-columns: 1fr 2fr 3fr 1fr;
+            /*ou grid-template-columns: repeat(8, 1fr);*/
+            grid-template-rows: 20vh 2fr 1fr;
+            column-gap: 20px;
+            grid-column-gap: 20px; /*pour les anciens nav*/
+            row-gap: 10px;
+            grid-row-gap: 10px; /*pour les anciens nav*/
+
+            /*raccourci gap*/
+            /* gap : 10px; */
+            gap : 10px 20px;
+            /*grid-gap : 20px 10px*/
+        }    
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- div.item-grid${item-grid$}*chiffre -->
+        <div class="item-grid1">item-grid1</div>
+        <div class="item-grid2">item-grid2</div>
+        <div class="item-grid3">item-grid3</div>
+        <div class="item-grid4">item-grid4</div>
+        <div class="item-grid5">item-grid5</div>
+        <div class="item-grid6">item-grid6</div>
+        <div class="item-grid7">item-grid7</div>
+        <div class="item-grid8">item-grid8</div>
+    </div>
+</body>
+</html>

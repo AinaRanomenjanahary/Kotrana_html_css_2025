@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+</head>
+
+<body>
+    <h1>Formulaire</h1>
+    <form action="formulaire.html">
+
+        <fieldset>
+            <legend>Nous contacter</legend>
+            <div>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" size="20" minlength="5" maxlength="20" placeholder="Ranom">
+            </div>
+
+            <div>
+                <label for="prenom">Prenom</label>
+                <input type="text" name="champ-prenom" id="prenom" size="20" value="Aina">
+            </div>
+
+            <div>
+                <label for="mail">Email</label>
+                <input type="email" id="mail">
+            </div>
+
+            <div>
+                <label for="fichier">Envoyer un fichier</label>
+                <input type="file" id="fichier" name="fichier_envoyer">
+            </div>
+
+            <div>
+                <label for="h">Homme</label>
+                <input type="radio" name="radio1" id="h" checked>
+
+                <label for="f">Femme</label>
+                <input type="radio" name="radio1" id="f">
+
+            </div>
+
+            <div>
+                <label for="password">Mot de passe</label>
+                <input type="password">
+            </div>
+
+            <div>
+                <label for="cgv">Accepter les conditions generales de ventes</label>
+                <input type="checkbox" name="check" id="cgu">
+            </div>
+
+            <div>
+                <input type="color">
+            </div>
+
+            <div>
+                <input type="number">
+            </div>
+
+            <div>
+                <input type="range">
+            </div>
+
+            <div>
+                <input type="date">
+            </div>
+
+            <div>
+                <textarea name="message" id="msg" cols="30" rows="10" placeholder="rediger votre message"></textarea>
+            </div>
+
+            <div>
+                <select>
+                    <option>Jean</option>
+                    <option>Luc</option>
+                    <option>Marc</option>
+                </select>
+            </div>
+
+            <div>
+                <input type="submit" value="Envoyer">
+                <input type="reset">
+            </div>
+
+        </fieldset>
+    </form>
+</body>
+
+</html>

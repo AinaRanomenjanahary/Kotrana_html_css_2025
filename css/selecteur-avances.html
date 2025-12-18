@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selecteurs css avancés attr</title>
+    <style>
+        a[href]{
+            background-color: red;
+        }
+
+        p[class]{
+            text-decoration:underline;
+        }
+         
+        p[class="para2"]{
+            color: blueviolet;
+        }
+
+        /* attr alt qui contient le mot */
+        img[alt~="wallpaper"]{
+            border-radius: 50%;
+            float: left;
+            padding-right: 20px;
+        }
+
+        /* attr alt qui commençait par le */
+        img[alt^=bb]{
+            border : 5px solid black;
+        }
+
+        /* attr qui se termine par */
+        img[src$="ge3.jpg"]{
+            border-radius: 20px;
+        }
+
+        /* contient tout le mot */
+        img[alt*="beau garçon"]{
+            border : 5px dotted red;
+        }
+
+        /* contien le mot  NON sensible à la casse, çad il prend tjr peut importe son ....Majuscule ou Minuscule */
+        img[alt*="gg"I ]{
+            border: 5px solid royalblue;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <a class="para" href="#" >lien</a>
+
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus laborum voluptatem repellat quasi soluta dicta, quod error animi nam modi officia qui commodi debitis similique, perspiciatis, sequi architecto ipsam fuga?</p>
+
+    <p class="para2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque nam est odit. Temporibus, vero assumenda, delectus qui illo sapiente officiis odio corporis quis consequatur deserunt exercitationem sint aut fugit ipsa.</p>
+
+    <img src="../image/image1.jpg" alt="image wallpaper" width="200" height="200">
+    <img src="../image/image2.jpg" alt="bbcm" width="200" height="200">
+    <img src="../image/image3.jpg" alt="ivato" width="200" height="200">
+    <img src="../image/image4.jpg" alt="beau garçon" width="200" height="200">
+    <img src="../image/image5.jpg" alt="GG b" width="200" height="200">
+</body>
+</html>

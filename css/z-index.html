@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <style>
+        .box-red {
+            position: relative;
+            width:200px;
+            height: 200px;
+            background-color: red;
+            border: solid;
+            top: 80px;
+            left: 50px;
+            z-index: 2;
+        }
+        .box-blue {
+            position: relative;
+            width:200px;
+            height: 200px;
+            background-color: blue;
+            border: solid;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>La propriété z-index</h1>
+    <div class="box-red"></div>
+    <div class="box-blue"></div>
+</body>
+</html>

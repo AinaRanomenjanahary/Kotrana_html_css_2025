@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>align-items</title>
+    <style>
+        
+        #conteneur-flexible {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            height: 200px;
+            border: 5px solid;
+            align-items: center;
+            /* axe secondaire */
+            /* align-items: center, flex-end, flex-start, stretch, baseline; */
+        }
+        #flex-item1 {
+            background-color: red;
+            width: 100px;
+            height: 100px;
+        }
+
+        #flex-item2 {
+            background-color: yellow;
+            width: 100px;
+            height: 100px;
+        }
+
+        #flex-item3 {
+            background-color: green;
+            width: 100px;
+            height: 100px;
+        }
+
+        #conteneur-flexible-stretch {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            height: 200px;
+            border: 5px solid;
+            align-items: stretch; 
+        }
+
+        #flex-stretch1 {
+            background-color: red;
+            width: 100px;
+        }
+
+        #flex-stretch2 {
+            background-color: yellow;
+            width: 100px;
+        }
+
+        #flex-stretch3 {
+            background-color: green;
+            width: 100px;
+        }
+
+        #conteneur-flexible-baseline {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            height: 200px;
+            border: 5px solid red;
+            align-items: baseline; 
+        }
+
+        #flex-baseline1 {
+            background-color: red;
+            width: 100px;
+            height: 100px;
+        }
+
+        #flex-baseline2 {
+            background-color: yellow;
+            width: 100px;
+            height: 100px;
+            font-size: 80px;
+        }
+
+        #flex-baseline3 {
+            background-color: green;
+            width: 100px;
+            height: 100px;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div id="conteneur-flexible">
+        <div id="flex-item1">1</div>
+        <div id="flex-item2">2</div>
+        <div id="flex-item3">3</div>
+    </div>
+    <br>
+    <div id="conteneur-flexible-stretch">
+        <div id="flex-stretch1">1</div>
+        <div id="flex-stretch2">2</div>
+        <div id="flex-stretch3">3</div>
+    </div>
+    <br>
+    <div id="conteneur-flexible-baseline">
+        <div id="flex-baseline1">1</div>
+        <div id="flex-baseline2">2</div>
+        <div id="flex-baseline3">3</div>
+        <p>milahatra ambony ny ligne 1 2 3</p>
+    </div>
+</body>
+</html>
